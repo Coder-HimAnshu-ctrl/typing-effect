@@ -1,0 +1,53 @@
+
+
+@font-face {
+    font-family: f1;
+    src: url('Creepy\ Fall.ttf');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+}
+.box{
+    position: relative;
+    width: 800px;
+    height: 100px;     
+    padding: 20px;
+    text-align: center;
+
+}
+h2{
+    color: #5c5959;
+    font-family: f1;
+    font-size: 4em;
+}
+.box span{
+    border-right: 2px solid #60f325;
+    color: #60f325;
+
+}
+.cursor{
+    position: absolute;
+    width:12px;
+    height: 12px;
+    border-radius: 50%;
+    mix-blend-mode: difference;
+    background-color: rgb(230, 230, 230) ;
+    z-index: 2;
+}
+.box:hover ~ .cursor{
+    scale: 8;
+    
+}
